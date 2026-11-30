@@ -1,0 +1,38 @@
+[
+  {
+    "id": "munya",
+    "name": "Munya Nemuna",
+    "role": "Sleep Maniac & Dreamscape Wanderer",
+    "summary": "A pink-haired girl who loves gaming, collects drowsiness, and weaves stories on the border between reality and dreams.",
+    "backstory": "Munya is more often seen with a sleep mask resting on her forehead than fully awake. To her, drowsiness is not mere fatigue, but a gateway into a tranquil realm of games and imagination. Behind her laid-back, yawning demeanor, she keeps a journal of warm dreams that she happily shares during her rare waking hours.",
+    "artwork": "art/munya.webp",
+    "accent": "#e8688c"
+  },
+  {
+    "id": "shorekeeper",
+    "name": "The Shorekeeper",
+    "role": "Guardian of the Black Shores & Nocturnal Echo Guide",
+    "summary": "A mysterious bright-blue-haired entity adorned with butterfly accessories, wandering quiet city streets under the moonlight.",
+    "backstory": "Known as the primary guardian of the Black Shores, she is accustomed to observing streams of data and frequency echoes from afar. Dressed in modern evening attire with headphones draped around her neck, she steps directly into the corners of a sleeping metropolis. Accompanied by glowing butterflies, she listens to the pulse of life and lingering memories beneath the city lights.",
+    "artwork": "art/shorekeeper.webp",
+    "accent": "#58a6ff"
+  },
+  {
+    "id": "shorekeeper_crimson",
+    "name": "The Shorekeeper: Crimson Metamorphosis",
+    "role": "Crimson Butterfly Queen & Corrupted Echo",
+    "summary": "An anomaly-tainted metamorphosis of the Shorekeeper, radiating a dark crimson aura with razor-sharp butterfly wings and a fractured halo.",
+    "backstory": "When the torrent of data and lamenting frequencies from the Tethys System surpasses her threshold, the serene blue of the Black Shores' guardian erupts into a blazing crimson anomaly. Her hair turns pale silver as black-and-red butterflies seal her right eye and chest. In this unreleased, corrupted form, she no longer merely observes echoes—she rewrites every frequency that dares draw near.",
+    "artwork": "art/shorekeeper_crimson.webp",
+    "accent": "#d91e36"
+  },
+  {
+    "id": "shorekeeper_azure",
+    "name": "The Shorekeeper: Azure Metamorphosis",
+    "role": "Seraph of the Black Shores & Pure Echo Core",
+    "summary": "The fully awakened form of the Shorekeeper, harmonizing astral frequencies with luminous sapphire butterfly wings.",
+    "backstory": "In stark contrast to her turbulent corrupted state, this azure metamorphosis represents the pinnacle of harmony between the Shorekeeper and the Tethys System. Her dark-blue butterfly wings scatter starlight particles that calm surrounding frequency storms. Crowned by a floating crystal halo and a sapphire butterfly crest, she stands as an eternal beacon preserving the balance of all living echoes.",
+    "artwork": "art/shorekeeper_azure.webp",
+    "accent": "#1e88e5"
+  }
+]
